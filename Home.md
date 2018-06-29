@@ -1,1 +1,1 @@
-Welcome to the Pumpkin wiki!
+Welcome to the Catorax wiki!
