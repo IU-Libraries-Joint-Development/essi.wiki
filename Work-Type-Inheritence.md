@@ -19,6 +19,15 @@ Of course, this is only useful if developers add useful behaviors to the resulti
 ### Archetype example
 As discussed above, and archetype consists of specialty modules that can be mixed into new work types via the `--archetype` flag. This breaks down those modules and also describes where they are mixed in to inheriting work types.
 
+**app/controllers/concerns/catorax/images_controller_behavior.rb**
+
+Adds custom controller behaviors that can be mixed in
+
+app/models/concerns/catorax/image_behavior.rb
+app/models/concerns/catorax/image_metadata.rb
+app/forms/concerns/catorax/image_form_behavior.rb
+app/indexers/concerns/catorax/image_indexer_behavior.rb
+
 
 When you run the generator with the `--archetype` option, you can see the files discussed above being manipulated via the Thor generator methods and commands:
 ```
