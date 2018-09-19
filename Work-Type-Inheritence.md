@@ -15,3 +15,23 @@ If you supply a value to `--archetype` it creates a new work type and then injec
 rails g hyrax:work MoreWork --archetype AnotherWork
 ```
 Of course, this is only useful if developers add useful behaviors to the resulting mix-in modules. For example, an archetype called Image might have additional metadata and presenter behaviors that are specific to providing a specialty user experience for images.
+
+### Archetype example
+As discussed above, and archetype consists of specialty modules that can be mixed into new work types via the `--archetype` flag. This breaks down those modules and also describes where they are mixed in to inheriting work types.
+
+
+When you run the generator with the `--archetype` option, you can see the files discussed above being manipulated via the Thor generator methods and commands:
+```
+$ rails g hyrax:work LillyImage --archetype Image
+        info  GENERATING WORK MODEL: LillyImage
+        (usual model creation, etc.)
+        ...
+        info  Behaviours of Image are being added to LillyImage
+      insert  app/models/lilly_image.rb
+      insert  app/models/lilly_image.rb
+      insert  app/controllers/hyrax/lilly_images_controller.rb
+        gsub  app/controllers/hyrax/lilly_images_controller.rb
+      insert  app/indexers/lilly_image_indexer.rb
+      insert  app/forms/hyrax/lilly_image_form.rb
+        gsub  spec/features/create_lilly_image_spec.rb
+```
