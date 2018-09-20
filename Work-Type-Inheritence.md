@@ -17,7 +17,9 @@ rails g hyrax:work MoreWork --archetype AnotherWork
 Of course, this is only useful if developers add useful behaviors to the resulting mix-in modules. For example, an archetype called Image might have additional metadata and presenter behaviors that are specific to providing a specialty user experience for images.
 
 ### Archetype example
-As discussed above, and archetype consists of specialty modules that can be mixed into new work types via the `--archetype` flag. This breaks down those modules and also describes where they are mixed in to inheriting work types.
+As discussed above, and archetype consists of specialty modules that can be mixed into new work types via the `--archetype` flag. This example breaks down those modules and also describes where they are mixed in to inheriting work types.
+
+Currently Catorax has three functioning archetypes that are persisted in the code repo and would activate automatically when installing from scratch.  One of those is the Image archetype, which is described in more detail below.
 
 **app/controllers/concerns/catorax/images_controller_behavior.rb**
 * Adds custom controller behaviors that can be mixed in to work type controllers.
