@@ -25,5 +25,6 @@ Copy content form [revised controller](https://github.com/IUPUI-Libraries/hybrid
 The above file requires that an ingest directory be configured. 
 
 ```config.hybridge_directory = '/dir/for/hybridge/ingest'```
+
 This configuration can be placed in the `config/environment/*` files.
 
