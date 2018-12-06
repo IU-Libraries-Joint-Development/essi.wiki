@@ -15,6 +15,15 @@ Run installer `rails g hybridge:install`
 ## Hyrax vs. Hyku consideration
 Hybridge is meant to be run inside a Hyku applications. The following steps can be followed in order allow Hybridge to work in a Hyrax application such as ESSI.
 
-### ingest directory
 ### controller file
+Changes are required in the hybridge ingest controller. Create a local override file at 
+`app/controllers/hybridge/ingest_controller.rb`.
+
+Copy content form [revised controller](https://github.com/IUPUI-Libraries/hybridge/blob/hyrax/app/controllers/hybridge/ingest_controller.rb) into file.
+
+### ingest directory
+The above file requires that an ingest directory be configured. 
+
+```config.hybridge_directory = '/dir/for/hybridge/ingest'```
+This configuration can be placed in the `config/environment/*` files.
 
