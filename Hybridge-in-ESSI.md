@@ -13,7 +13,7 @@ Run `bundle install`
 Run installer `rails g hybridge:install`
 
 ## Hyrax vs. Hyku consideration
-Hybridge is meant to be run inside a Hyku applications. The following steps can be followed in order allow Hybridge to work in a Hyrax application such as ESSI.
+Hybridge is meant to be run inside a Hyku applications. The following steps can be followed in order for Hybridge to work in a Hyrax application such as ESSI.
 
 ### controller file
 Changes are required in the hybridge ingest controller. Create a local override file at 
