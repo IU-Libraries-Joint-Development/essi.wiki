@@ -1,7 +1,7 @@
 ### Archetypes
 At IU we want to be able share behaviors of closely related things, which implies the need for specialties of common work types.  Currently you can easily create new work types in Hyrax via a Rails generator, but ideally you should also be able to say it is 'a kind of' an existing work type, thus allowing a hierarchy of inheritance.   
 
-To support this, Catorax adds the concept of "archetypes". An archetype is a work type that has its specialty behaviors codified into mix-in modules that can be included into other work types. To be able to create a work type based on an archetype, the Hyrax generator was overridden to add the ability to pass an archetype name as an option and subsequently inject its behaviors into the work type's resulting classes. Also, the generator can create a new archetype and templates of its mix-in modules.
+To support this, ESSI adds the concept of "archetypes". An archetype is a work type that has its specialty behaviors codified into mix-in modules that can be included into other work types. To be able to create a work type based on an archetype, the Hyrax generator was overridden to add the ability to pass an archetype name as an option and subsequently inject its behaviors into the work type's resulting classes. Also, the generator can create a new archetype and templates of its mix-in modules.
 
 Usage:
 
@@ -19,25 +19,25 @@ Of course, this is only useful if developers add useful behaviors to the resulti
 ### Archetype example
 As discussed above, and archetype consists of specialty modules that can be mixed into new work types via the `--archetype` flag. This example breaks down those modules and also describes where they are mixed in to inheriting work types.
 
-Currently Catorax has three functioning archetypes that are persisted in the code repo and would activate automatically when installing from scratch.  One of those is the Image archetype, whose modules are described in more detail below:
+Currently ESSI has three functioning archetypes that are persisted in the code repo and would activate automatically when installing from scratch.  One of those is the Image archetype, whose modules are described in more detail below:
 
-**app/controllers/concerns/catorax/images_controller_behavior.rb**
+**app/controllers/concerns/essi/images_controller_behavior.rb**
 * Adds custom controller behaviors that can be mixed in to work type controllers.
 * Gets mixed into `app/controllers/hyrax/[image_work_type]_controller.rb`
 
-**app/models/concerns/catorax/image_behavior.rb**
+**app/models/concerns/essi/image_behavior.rb**
 * Adds custom model behaviors that can be mixed in to work type models.
 * Gets mixed into `app/models/[image_work_type].rb`
 
-**app/models/concerns/catorax/image_metadata.rb**
+**app/models/concerns/essi/image_metadata.rb**
 * Adds custom metadata behaviors that can be mixed in to work type models.
 * Gets mixed into `app/models/[image_work_type].rb`
 
-**app/forms/concerns/catorax/image_form_behavior.rb**
+**app/forms/concerns/essi/image_form_behavior.rb**
 * Adds custom form behaviors that can be mixed in to work type form classes.
 * Gets mixed into `app/forms/hyrax/[image_work_type]_form.rb`
 
-app/indexers/concerns/catorax/image_indexer_behavior.rb
+app/indexers/concerns/essi/image_indexer_behavior.rb
 * Adds custom indexing behaviors that can be mixed in to work type indexer classes.
 * Gets mixed into `app/indexers/[image_work_type]_indexer.rb`
 

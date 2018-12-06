@@ -1,1 +1,1 @@
-Welcome to the Catorax wiki!
+Welcome to the ESSI wiki!
