@@ -28,3 +28,8 @@ The above file requires that an ingest directory be configured.
 
 This configuration can be placed in the `config/environment/*` files.
 
+### generic work type
+Currently, hybridge appears to only work for Generic Works. ESSI includes the GenericWork model, but not the form. Running the work type generator, but ignoring the model creation, takes care of this.
+
+```rails generate hyrax:work GenericWork```
+
