@@ -19,7 +19,7 @@ Hybridge is meant to be run inside a Hyku applications. The following steps can 
 Changes are required in the hybridge ingest controller. Create a local override file at 
 `app/controllers/hybridge/ingest_controller.rb`.
 
-Copy content from [revised controller](https://gist.github.com/andjsmit/f43c5b877ffa8cd77c154ed69913f604) into file.
+Copy content from [revised controller](https://gist.github.com/andjsmit/f43c5b877ffa8cd77c154ed69913f604) gist into file.
 
 ### ingest directory
 The above file requires that an ingest directory be configured. 
