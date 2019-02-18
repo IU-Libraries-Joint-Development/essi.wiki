@@ -1,5 +1,5 @@
 ## Workflows in Pages via Plum
-These workflows were built in Plum and inherited in Pumpkin:
+A basic workflow was built into Plum but not easily changed by configuration.  The workflow states and labels are:
 
 ```
 pending:
