@@ -23,3 +23,7 @@ So to build correctly and deploy, the local environment should be complete with 
 5. Now build and run:
 * docker build --tag=essi .
 * docker run --net="host" -p 3000:3000 essi
+
+Notes: 
+* A local instance of Redis should also be running on the host machine. 
+* If using Docker for Mac, all `localhost` and `127.0.0.1` references should be replaced with `host.docker.internal` in `config/essi_config.example.yml`.
